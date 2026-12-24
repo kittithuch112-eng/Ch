@@ -1,6 +1,8 @@
 'use client';
 
 import { useMemo, useState } from 'react';
+import schoolLogo from './phromkhiri-school-logo.jpeg';
+import pharmacyLogo from './walailak-pharmacy-logo.png';
 
 type Symptom = { id: string; label: string; icon: string; questions: string[] };
 type RequestRecord = { id: string; date: string; symptom: string; status: string; note: string };
@@ -51,7 +53,7 @@ export default function Home() {
   return <main className="app-shell">
     <header className="topbar">
       <button className="brand" onClick={reset} aria-label="กลับหน้าหลัก">
-        <img className="school-logo" src="/phromkhiri-school-logo.jpeg" alt="ตราโรงเรียนพรหมคีรีพิทยาคม" />
+        <img className="school-logo" src={schoolLogo.src} alt="ตราโรงเรียนพรหมคีรีพิทยาคม" />
         <span className="brand-copy">
           <b>School MedSafe</b>
           <small>STUDENT HEALTH PORTAL</small>
@@ -64,7 +66,7 @@ export default function Home() {
           <b>สำนักวิชาเภสัชศาสตร์</b>
           <strong>มหาวิทยาลัยวลัยลักษณ์</strong>
         </div>
-        <img className="sponsor-logo" src="/walailak-pharmacy-logo.png" alt="ตราสำนักวิชาเภสัชศาสตร์ มหาวิทยาลัยวลัยลักษณ์" />
+        <img className="sponsor-logo" src={pharmacyLogo.src} alt="ตราสำนักวิชาเภสัชศาสตร์ มหาวิทยาลัยวลัยลักษณ์" />
         <span className="demo-pill">DEMO MODE</span>
       </div>
     </header>

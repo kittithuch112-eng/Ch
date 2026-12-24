@@ -8,12 +8,15 @@ GitHub repository root. You do not need to upload an `app/` or `pages/` folder.
 1. Open the GitHub repository.
 2. Choose **Add file → Upload files**.
 3. Select all files in this package (including `page.tsx`, `layout.tsx`,
-   `globals.css`, `package.json`, and `prepare-pages.cjs`).
+   `globals.css`, `phromkhiri-school-logo.jpeg`, `walailak-pharmacy-logo.png`,
+   `package.json`, and `prepare-pages.cjs`).
 4. Upload them together as individual files to the repository root, then commit.
 
 Do not upload the ZIP file itself as the project source.
 
 ## How the Next.js build works
+
+Both logo image files are also stored directly at the repository root (not in `public/` or any image folder). `page.tsx` imports them as local static assets so Next.js can bundle them.
 
 The source files remain at the repository root. The `prebuild` and `predev`
 scripts run `prepare-pages.cjs`, which generates the required `pages/` directory
